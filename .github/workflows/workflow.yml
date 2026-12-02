@@ -14,7 +14,7 @@ jobs:
 
       - name: Lint PHP files
 
-        uses: overtrue/phplint@main
+        uses: overtrue/phplint@9.7
         with:
           path: .
-          options: --exclude=vendor --no-cache
+          options: --exclude=vendor
