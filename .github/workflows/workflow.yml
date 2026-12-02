@@ -17,4 +17,4 @@ jobs:
         uses: overtrue/phplint@main
         with:
           path: .
-          options: --exclude=vendor
+          options: --exclude=vendor --no-cache
