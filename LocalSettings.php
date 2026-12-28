@@ -607,10 +607,16 @@ $wgRCFeeds['irc'] = [
 	'omit_bots' => true,
 ];
 
-$wgOATHRequiredForGroups = [
-    'interface-admin',
-    'steward',
-    'sysadmin'
+$wgRestrictedGroups = [
+    'interface-admin' => [
+        'memberConditions' => [ 'oath.has_2fa' ],
+    ],
+    'steward' => [
+        'memberConditions' => [ 'oath.has_2fa' ],
+    ],
+    'sysadmin' => [
+        'memberConditions' => [ 'oath.has_2fa' ],
+    ],
 ];
 
 //Custom rate limits (specifically for badcaptcha)
